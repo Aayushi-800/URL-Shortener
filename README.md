@@ -215,14 +215,21 @@ Both commands completed successfully during project testing.
 
 ## 👩‍💻 Author
 
-**Aayushi **
+**Aayushi**
 
 B.Tech Computer Science & Engineering
 
-\<p align="center">   \<a href="[https://github.com/Aayushi-800](https://github.com/Aayushi-800)">     \<img src="[https://img.shields.io/badge/GitHub-Aayushi--800-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Aayushi--800-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile" />   \</a>   \<a href="[https://github.com/Aayushi-800/URL-Shortener](https://github.com/Aayushi-800/URL-Shortener)">     \<img src="[https://img.shields.io/badge/Project-ShortLink-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Project-ShortLink-blue?style=for-the-badge\&logo=github)" alt="Project Repository" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Aayushi-800">
+    <img src="https://img.shields.io/badge/GitHub-Aayushi--800-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+  <a href="https://github.com/Aayushi-800/URL-Shortener">
+    <img src="https://img.shields.io/badge/Project-ShortLink-blue?style=for-the-badge&logo=github" alt="Project Repository" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \*\*Built with ❤️ using React, Node.js, Express, and MongoDB.\*\*
-\</p>
+<p align="center">
+  **Built with ❤️ using React, Node.js, Express, and MongoDB.**
+</p>
