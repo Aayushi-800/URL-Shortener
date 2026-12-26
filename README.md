@@ -48,8 +48,6 @@ Users can generate short URLs, create custom aliases, manage their links through
 
 ## 🖥️ Screenshots
 
-## 🖥️ Screenshots
-
 ### 📊 Dashboard
 ![Dashboard](./screenshots/dashboardurl.png)
 
