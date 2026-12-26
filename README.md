@@ -231,5 +231,5 @@ B.Tech Computer Science & Engineering
 ---
 
 <p align="center">
-  **Built with ❤️ using React, Node.js, Express, and MongoDB.**
+  <strong>Built with ❤️ using React, Node.js, Express, and MongoDB.</strong>
 </p>
