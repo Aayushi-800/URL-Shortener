@@ -20,7 +20,7 @@ const allowedOrigins = (process.env.CORS_ORIGINS || "")
     .split(",")
     .map((origin) => origin.trim())
     .filter(Boolean);
-allowedOrigins.push("https://url-shortner-nine-gray.vercel.app");
+allowedOrigins.push("https://url-shortener-ten-jet.vercel.app");
 
 app.use(cors({
     origin: (origin, callback) => {
