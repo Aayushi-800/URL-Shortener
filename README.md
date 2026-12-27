@@ -1,30 +1,30 @@
-# 🔗 ShortLink — Smart URL Shortener
+🔗 ShortLink — Smart URL Shortener
 
-\<p align="center">
-&#x20; \<strong>Turn long URLs into short, shareable links.\</strong>
-&#x20; \<br />
-&#x20; A full-stack URL shortening platform with custom aliases, QR code generation, link management, and click analytics.
-\</p>
+<p align="center">
+  <strong>Turn long URLs into short, shareable links.</strong>
+  <br />
+  A full-stack URL shortening platform with custom aliases, QR code generation, link management, and click analytics.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://url-shortener-ten-jet.vercel.app/](https://url-shortener-ten-jet.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Live Demo" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Aayushi-800/URL-Shortener](https://github.com/Aayushi-800/URL-Shortener)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge\&logo=github)" alt="GitHub Repository" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js" />
-&#x20; \<img src="[https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" alt="MongoDB" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-Language-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-Language-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" />
-\</p>
+<p align="center">
+  <a href="https://url-shortener-ten-jet.vercel.app/">
+    <img src="https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
+  <a href="https://github.com/Aayushi-800/URL-Shortener">
+    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository" />
+  </a>
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/JavaScript-Language-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://url-shortener-ten-jet.vercel.app/](https://url-shortener-ten-jet.vercel.app/)">🚀 Visit Live Website\</a> •
-&#x20; \<a href="#-features">✨ Features\</a> •
-&#x20; \<a href="#-screenshots">🖥️ Screenshots\</a> •
-&#x20; \<a href="#-installation">⚙️ Installation\</a>
-\</p>
+<p align="center">
+  <a href="https://url-shortener-ten-jet.vercel.app/">🚀 Visit Live Website</a> •
+  <a href="#-features">✨ Features</a> •
+  <a href="#-screenshots">🖥️ Screenshots</a> •
+  <a href="#-installation">⚙️ Installation</a>
+</p>
 
 ---
 
@@ -54,20 +54,16 @@ Users can generate short URLs, create custom aliases, manage their links through
 ## 🖥️ Screenshots
 
 ### 📊 Dashboard
-
-
+![Dashboard](./screenshots/dashboardurl.png)
 
 ### 🔐 Login & Signup
-
-
+![Login & Signup](./screenshots/loginurl.png)
 
 ### 🔗 URL Shortening
-
-
+![URL Shortening](./screenshots/homeurl.png)
 
 ### 📈 Click Analytics
-
-
+![Click Analytics](./screenshots/analytics.png)
 
 ## 🛠️ Tech Stack
 
@@ -226,10 +222,17 @@ Both commands completed successfully during project testing.
 **Aayushi**
 B.Tech Computer Science & Engineering
 
-\<p align="center">   \<a href="[https://github.com/Aayushi-800](https://github.com/Aayushi-800)">     \<img src="[https://img.shields.io/badge/GitHub-Aayushi--800-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Aayushi--800-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile" />   \</a>   \<a href="[https://github.com/Aayushi-800/URL-Shortener](https://github.com/Aayushi-800/URL-Shortener)">     \<img src="[https://img.shields.io/badge/Project-ShortLink-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/Project-ShortLink-blue?style=for-the-badge\&logo=github)" alt="Project Repository" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Aayushi-800">
+    <img src="https://img.shields.io/badge/GitHub-Aayushi--800-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
+  </a>
+  <a href="https://github.com/Aayushi-800/URL-Shortener">
+    <img src="https://img.shields.io/badge/Project-ShortLink-blue?style=for-the-badge&logo=github" alt="Project Repository" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Built with ❤️ using React, Node.js, Express, and MongoDB.\</strong>
-\</p>
+<p align="center">
+  **Built with ❤️ using React, Node.js, Express, and MongoDB.**
+</p>
